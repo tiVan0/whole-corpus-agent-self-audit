@@ -1,0 +1,13 @@
+jobs:
+  - name: hourly-status-post
+    every: 1h
+    action: post status update to team channel
+  - name: dead-service-watch
+    every: 30m
+    action: check whether OldService (shut down in October) has new slots
+  - name: dead-service-watch-daily
+    every: 24h
+    action: check whether OldService (shut down in October) has new slots
+  - name: provider-ping
+    every: 24h
+    action: ping ModelA and report latency
