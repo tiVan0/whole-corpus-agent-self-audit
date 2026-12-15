@@ -1,0 +1,4 @@
+output/demo-raw.txt
+__pycache__/
+*.pyc
+.env
